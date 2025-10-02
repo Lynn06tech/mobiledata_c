@@ -1,0 +1,34 @@
+//C program
+/*
+Name: Wamagata Lynn Njeri
+Reg no:CT101/G/26423/25
+Description:Mobiledata purchase
+*/
+    #include <stdio.h>
+
+int main( ) {
+    int choice;
+
+    printf("Enter choice (1-4): ");
+    scanf("%d", &choice);
+
+    switch (choice) {
+        case 1:
+            printf("selected the 100 MB bundle,  costs 50 KES.\n");
+            break;
+        case 2:
+            printf("selected the 500 MB bundle,costs 200 KES.\n");
+            break;
+        case 3:
+            printf("selected the 1 GB bundle,  costs 350 KES.\n");
+            break;
+        case 4:
+            printf("selected the 2 GB bundle, costs 600 KES.\n");
+            break;
+        default:
+            printf("Invalid choice.\n");
+            break;
+    }
+
+    return 0;
+}
